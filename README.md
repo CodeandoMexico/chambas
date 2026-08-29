@@ -7,6 +7,8 @@ Una bolsa de trabajo que busca conectar a hackers con oportunidades laborales pa
 * [Ver trabajos abiertos](https://github.com/CodeandoMexico/jobs/issues)
 * [Agregar un trabajo a la bolsa](https://github.com/CodeandoMexico/jobs/issues/new).
 
+También puedes [buscar y filtrar las vacantes de este repositorio en openings.dev](https://openings.dev/communities/CodeandoMexico/chambas). Cada resultado enlaza al issue original, donde están los detalles actualizados y las instrucciones para postularte.
+
 ## Cómo agregar un trabajo
 
 1. [Crea un nuevo issue](https://github.com/CodeandoMexico/jobs/issues/new) llenando la plantilla.
